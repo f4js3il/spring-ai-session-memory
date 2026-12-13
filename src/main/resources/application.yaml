@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: spring-ai-session-memory
+  ai:
+    bedrock:
+      converse:
+        chat:
+          model: us.anthropic.claude-haiku-4-5-20251001-v1:0
+    session:
+      repository:
+        jdbc:
+          initialize-schema: always
+server:
+  port: 14004
